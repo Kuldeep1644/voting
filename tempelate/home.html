@@ -1,0 +1,78 @@
+<html>
+<body>
+    {% include 'nav.html' %}
+    <h3>Welcome &emsp; &emsp; {{email}} &emsp; &emsp; &emsp; <a href="/lout" class="btn btn-danger">Logout</a></h3>
+    
+<center><h1>Welcome to Home Page</h1></center><hr>
+
+<div class="row">
+    <div class="col-md-4" style="box-shadow: 0 2px 4px rgba(227, 27, 27, 0.1);">
+        <center><h3 style="color: white;background-color: black;">Vote Counting</h3></center><br>
+       
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Party Name</th>
+                    <th>Votes</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in totalvote %}
+                <tr>
+                    <td>{{ row.party }}</td>
+                    <td>{{ row.vote}}</td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="2">No data available</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+
+
+
+        </table>
+    </div>
+
+
+
+
+    <div class="col-md-4" style="box-shadow: 0 2px 4px rgba(227, 27, 27, 0.1);">
+      
+        <center><h3 style="color: white;background-color: black;">Add Party | Remove Party</h3></center><hr>
+        
+        <form>
+          
+        Enter Party Name: 
+        <br><input type="text" name="p" class="form-control">
+        <br>
+        &emsp;&emsp;
+        <input type="submit"  name="addparty" value="Add" class="btn btn-success"> 
+        &emsp;&emsp;
+        <input type="submit"  name="removeparty" value="Remove" class="btn btn-danger"><br><br>
+
+        <div class="col-md-12" style="background-color: aqua;color: black;">{{msg}}</div>
+    </form>
+    </div>
+
+    <div class="col-md-4" style="box-shadow: 0 2px 4px rgba(117, 27, 227, 0.1);">
+        <center><h3 style="color: white;background-color: black;">Add Voter | Remove Voter</h3></center><hr>
+        <form>
+        Enter Voter Email :<br>
+        <input type="text" name="e" class="form-control"><br>
+        Enter Voter Name :
+        <input type="text" name="n" class="form-control">
+        <br>
+        Enter Your Phone Number :
+        <input type="text" name="num" class="form-control"><br>
+        &emsp;&emsp;
+        <input type="submit"  name="addvoter" value="Add" class="btn btn-success">
+        &emsp;&emsp;
+        <input type="submit"  name="removevoter" value="Remove" class="btn btn-danger">
+
+         <div class="col-md-12" style="background-color: aqua;color: black;">{{msg}}</div>
+        </form>
+    </div>
+</div></body>
+
+</html>

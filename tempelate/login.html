@@ -1,0 +1,31 @@
+<html>
+<body>
+        {% include 'nav.html' %}
+        <h3>Welcome &emsp; &emsp; {{vemail}} &emsp; &emsp; &emsp; <a href="/lout" class="btn btn-danger">Logout</a></h3>
+
+<center><h1> Welcome to Login  Page</h1></center><hr>
+
+<div class="row">
+    <div class="col-md-4"></div>
+
+    <div class="col-md-4">
+<div class="alert alert-success" role="alert">
+
+    {{msg}}
+</div>
+
+        <form>
+            Enter Email :
+            <input type="text" class="form-control" name="email"><br>
+            Enter  Pin
+            <input type="text" class="form-control" name="p"><br>
+            
+            
+            <input type="submit" name="submit" class="btn btn-success" value="Login">
+        </form>
+    </div>
+    <div class="col-md-4">
+    </div>
+</div>
+</body>
+</html>
