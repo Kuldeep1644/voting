@@ -124,6 +124,6 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 
 # Twilio SMS Configuration
-TWILIO_ACCOUNT_SID = 'AC8edae487c146f3b7cd6d8a6bbd5e2e76'
-TWILIO_AUTH_TOKEN = '936c4c2a143ace170e7fc1e7a58054c8'
-TWILIO_PHONE_NUMBER = '+15673472967'  # your Twilio phone number
+TWILIO_ACCOUNT_SID = 'your_twilio_account_sid'
+TWILIO_AUTH_TOKEN = 'your_twilio_auth_token'
+TWILIO_PHONE_NUMBER = '+1234567890'  # your Twilio phone number
